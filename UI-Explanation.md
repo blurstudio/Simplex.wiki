@@ -140,49 +140,9 @@ The settings panel allows for some extra control over Shapes, Sliders, Combos, a
     * `Maximum`: How far to the right the blend will go. Everything to the right of this will have a falloff value of 1.0
 
 
-## Sample Walkthrough
-
-
-Start simplex:
-![Blank][7]
-
-Get your selected object, and then create a new system
-![Name 2][9]
-
-Select your system in the left panel, and click the `Slider` button
-![New Slider 1][12]
-
-Give it a name, and click OK.  For this, we created a slider called "JawOpen"
-![New Slider 2][13]
-
-Select the Slider and click the shape button a few times.  
-Rename your shapes (doubleclick to edit), and give them proper values for a nice even progression
-This would probably be a good time to extract these shapes and sculpt them.
-![New Shape Rename][16]
-
-Make some new sliders with the "FaceShapes" system selected and open the settings panel. Here we added "Pucker" and "cornerPuller_X".
-![Extra Sliders][17]
-
-Open the group dropdown in the settings and choose a better group for the cornerPuller_X slider. Then rename the group to something a little nicer
-![Group Select][18]
-
-![Group Rename][20]
-
-Select the two shapes in the slider panel
-![Combo Select][21]
-
-Click the `Combo Selected` button
-![Combo Created][22]
-
-Make more combos!
-![All Combos][23]
-
-
-
-
 [1]: https://github.com/blurstudio/Simplex/blob/master/docs/images/SimplexExample.png
 [2]: https://github.com/blurstudio/Simplex/blob/master/docs/images/SimplexHeader.png
-[3]: https://github.com/blurstudio/Simplex/blob/master/docs/images/SimplexSliderPanel.png
+[3]: https://github.com/blurstudio/Simplex/blob/master/docs/images/SimplexShapePanel.png
 [4]: https://github.com/blurstudio/Simplex/blob/master/docs/images/SimplexComboPanel.png
 [5]: https://github.com/blurstudio/Simplex/blob/master/docs/images/SimplexBottomPanel.png
 [6]: https://github.com/blurstudio/Simplex/blob/master/docs/images/SimplexSettingsPanel.png
